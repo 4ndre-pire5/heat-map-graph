@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/heat-map-graph/static/css/main.1dde0b94.css",
+    "main.js": "/heat-map-graph/static/js/main.45611e30.js",
+    "index.html": "/heat-map-graph/index.html",
+    "main.1dde0b94.css.map": "/heat-map-graph/static/css/main.1dde0b94.css.map",
+    "main.45611e30.js.map": "/heat-map-graph/static/js/main.45611e30.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1dde0b94.css",
+    "static/js/main.45611e30.js"
+  ]
+}
